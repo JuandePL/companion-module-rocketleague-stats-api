@@ -5,6 +5,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-11-29
+
 ### Added
 
 - **Stats setup** (Broadcast suite mode): pick the stats of the match HUD step by step from Companion buttons: the kind (team, 2 teams, player, player vs player), the team or players, then one or several stats and match / series data. **Done** sends them to the suite. With the actions **Suite: stats setup** and **Suite: stats setup choice**, `suiteSetup…` variables, feedbacks for the choices, and the **Stats setup** presets. The page jumps use Companion's **Surface: Set to page** (see the help) ([#7]).
@@ -86,7 +88,8 @@ First release ([#1]).
 - Optional automatic `PacketSendRate` setup in `TAStatsAPI.ini` when Rocket League runs on the same computer.
 - Automatic reconnection, so the module can be started before the game.
 
-[Unreleased]: https://github.com/JuandePL/companion-module-rocketleague-stats-api/compare/v0.3.0...HEAD
+[Unreleased]: https://github.com/JuandePL/companion-module-rocketleague-stats-api/compare/v0.4.0...HEAD
+[0.4.0]: https://github.com/JuandePL/companion-module-rocketleague-stats-api/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/JuandePL/companion-module-rocketleague-stats-api/compare/v0.1.0...v0.3.0
 [0.2.0]: https://github.com/JuandePL/companion-module-rocketleague-stats-api/compare/v0.1.0...98f0abc139c6db380d37cb2aadbd81e4bac960de
 [0.1.0]: https://github.com/JuandePL/companion-module-rocketleague-stats-api/releases/tag/v0.1.0
